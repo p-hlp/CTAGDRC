@@ -5,6 +5,23 @@
 
 <img src="Documentation/CTAGDRC_Snap.png" width="70%">
 
+## Download
+
+Download prebuilt binaries in the [Releases](https://github.com/p-hlp/CTAGDRC/releases) tab.
+
+> Note to MacOS users: The binaries are not signed, meaning you may have to [disable gatekeeper](https://disable-gatekeeper.github.io/) to use it.
+
+## Building
+
+Configure:
+```bash
+# configure
+cmake -S . -B build
+
+# build
+cmake --build build --config Release
+```
+
 <!-- omit in toc -->
 ## Contents
 - [Introduction](#introduction)
